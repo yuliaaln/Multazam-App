@@ -1,0 +1,15 @@
+# Environment Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# File rahasia (API key)
+.env
+.streamlit/secrets.toml
+
+# Notebook checkpoint
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
